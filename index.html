@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="author" content="anabalonarael@gmail.com">
+    <link rel="icon" type="image/png" sizes="32x32" href="static/img/corazon.webp">
+    <title>Te amo mi vidaa!</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Dancing+Script:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="static/css/styles.css">
+</head>
+
+<body>
+    <canvas id="chispas"></canvas>
+
+    <section id="escena-inicio" class="escena activa">
+        <h1>Te hice un pequeño regalito amorr!!</h1>
+        <button id="regalo" aria-label="Abrir regalo">
+            <div class="tapa"></div>
+            <div class="base"></div>
+        </button>
+        <p class="subtitulo">Toca la cajitaa! :-)</p>
+    </section>
+
+    <section id="escena-mensajes" class="escena">
+        <p id="mensaje-flotante"></p>
+        <button id="btn-siguiente">Continuar</button>
+    </section>
+
+    <section id="escena-ramo" class="escena">
+        <div class="marco-video">
+            <video id="video-ramo" autoplay loop muted playsinline>
+                <source src="resources/ramo_dani.mp4" type="video/mp4">
+            </video>
+        </div>
+        <button id="repetir">Volver a ver</button>
+    </section>
+
+    <script type="module" src="static/js/main.js"></script>
+</body>
+
+</html>
